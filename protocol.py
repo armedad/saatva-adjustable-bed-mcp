@@ -40,6 +40,8 @@ TAP_CODES = {
     "head_massage_down": 0x4D,
     "foot_massage_up": 0x4E,
     "foot_massage_down": 0x4F,
+    "massage_timer_10": 0x5F,
+    "massage_timer_20": 0x63,
 }
 
 

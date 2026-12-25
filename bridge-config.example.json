@@ -1,6 +1,4 @@
 {
-  "host": "0.0.0.0",
-  "port": 8952,
   "idle_seconds": 90,
   "max_move_seconds": 30,
   "pulse_seconds": 0.4,
@@ -8,5 +6,5 @@
     "QRRM153912": "57:4C:54:01:CF:0A",
     "QRRM147600": "57:4C:54:7A:25:A2"
   },
-  "token": "replace-with-a-long-random-token"
+  "labels": {}
 }
